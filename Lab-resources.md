@@ -18,7 +18,7 @@ Users Need to be very careful about the cost
 * CLSA - Hosted on CERC's Alliance Canada space  
 Data preview portal at https://datapreview.clsa-elcv.ca/datasets  
 
-* Curated GWAS summary statistics available
+* Curated GWAS summary statistics available  
 • GWAS pipeline for UKB, CLSA, All of Us available
 * MR and colocalization pipeline available
 
