@@ -1,25 +1,34 @@
-Alliance Canada and hydra uses the Slurm Workload Manager.  
+# Job Submission on Alliance Canada and Hydra (Using Slurm)
 
-Useful Links:  
-Running jobs@Alliance Doc: https://docs.alliancecan.ca/wiki/Running_jobs  
-Cheat Sheet for Slurm-PBS conversion: https://hpcc.umd.edu/hpcc/help/slurmenv.html
+Alliance Canada and Hydra use the Slurm Workload Manager for job scheduling. Below are useful links and example scripts.
 
-Example slurm script:  
-`#!/bin/bash
+## Useful Links
+
+- [Running Jobs @ Alliance Documentation](https://docs.alliancecan.ca/wiki/Running_jobs)
+- [Slurm-PBS Conversion Cheat Sheet](https://hpcc.umd.edu/hpcc/help/slurmenv.html)
+
+## Example Slurm Script
+
+```bash
+#!/bin/bash
 #SBATCH --job-name=script
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=24GB
-#SBATCH -t 8:00:00
+#SBATCH --time=8:00:00
 #SBATCH --array=1-22
-#SBATCH -o ./log/output.%j.out
-#SBATCH -e ./log/output.%j.err
+#SBATCH --output=./log/output.%j.out
+#SBATCH --error=./log/output.%j.err
 
 cd $SLURM_SUBMIT_DIR
-chr=${SLURM_ARRAY_TASK_ID}`
+chr=${SLURM_ARRAY_TASK_ID}
 
-Example PBS script:
-`#!/bin/bash
+# Your commands go here
+echo "Processing chromosome ${chr}"
+```
+## Example PBS Script
+```
+#!/bin/bash
 #PBS -N script
 #PBS -o log/${PBS_JOBNAME}.o${PBS_JOBID}
 #PBS -e log/${PBS_JOBNAME}.e${PBS_JOBID}
@@ -30,4 +39,8 @@ Example PBS script:
 #PBS -t 1-22
 
 cd ${PBS_O_WORKDIR}
-chr=${$PBS_TASK_ID}`
+chr=${PBS_ARRAYID}
+
+# Your commands go here
+echo "Processing chromosome ${chr}"
+```
