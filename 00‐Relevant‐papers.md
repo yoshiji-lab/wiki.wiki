@@ -27,6 +27,6 @@ Tweet: https://x.com/MinSeoKim_MD/status/1854647959083733407
 Metabolic Polygenic Risk Scores for Prediction of Obesity, Type 2 Diabetes, and Related Morbidities
 Min Seo Kim, Qiuli Chen, Yang Sui, Xiong Yang, Shaoqi Wang, Lu-Chen Weng, So Mi Jemma Cho, Satoshi Koyama, Xinyu Zhu, Kang Yu, Xingyu Chen, Rufan Zhang, Wanqing Yin, Shuangqiao Liao, Zhaoqi Liu, Fowzan S Alkuraya, Pradeep Natarajan, Patrick T. Ellinor, Akl C. Fahed, Minxian Wang
 medRxiv 2024.11.01.24316620; doi: https://doi.org/10.1101/2024.11.01.24316620  
-[https://www.medrxiv.org/content/10.1101/2024.11.01.24316620v1](https://www.medrxiv.org/content/10.1101/2024.11.01.24316620v1)
+[https://www.medrxiv.org/content/10.1101/2024.11.01.24316620v1](https://www.medrxiv.org/content/10.1101/2024.11.01.24316620v1)  
 Tweet: https://x.com/MinSeoKim_MD/status/1855669213991739614  
 #PRS #Broad #MetabolicSyndrome
