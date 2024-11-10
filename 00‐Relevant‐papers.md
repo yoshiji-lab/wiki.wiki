@@ -30,3 +30,6 @@ medRxiv 2024.11.01.24316620; doi: https://doi.org/10.1101/2024.11.01.24316620
 [https://www.medrxiv.org/content/10.1101/2024.11.01.24316620v1](https://www.medrxiv.org/content/10.1101/2024.11.01.24316620v1)  
 Tweet: https://x.com/MinSeoKim_MD/status/1855669213991739614  
 #PRS #Broad #MetabolicSyndrome
+
+Madsen, A.L., Bonàs-Guarch, S., Gheibi, S. et al. Genetic architecture of oral glucose-stimulated insulin release provides biological insights into type 2 diabetes aetiology. Nat Metab 6, 1897–1912 (2024). https://doi.org/10.1038/s42255-024-01140-6
+#Diabetes #GlycemicTraits
