@@ -22,4 +22,4 @@ Data preview portal at https://datapreview.clsa-elcv.ca/datasets
 • GWAS pipeline for UKB, CLSA, All of Us available
 * MR and colocalization pipeline available
 
-* PI has access to Mass General Brigham Biobank through his affiliation with MGBB.
+* PI has access to MGBB through his affiliation with MGB-RI.
